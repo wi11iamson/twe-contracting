@@ -1,0 +1,10 @@
+# Grounding card (wi11iamson Constitution, "The grounding card"). One per repo.
+purpose: "The public website twecontracting.com for Jordan's brother-in-law's contracting business, served by GitHub Pages."
+owner: jordan
+data_class: public
+dhm: "n/a"  # not a product
+evals: "n/a, a static brochure site with no code to test"
+price_vs_run_cost: "n/a, family favor"
+one_way_doors: [send, spend, publish, delete, merge-main, contact-people, access-change, sign, client-data]
+feedback_channel: "the business owner, through Jordan"
+loop: "owner's corrections to copy; keeps the business findable online"
